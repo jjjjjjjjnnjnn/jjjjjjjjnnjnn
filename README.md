@@ -1,30 +1,34 @@
-# jjjjjjjjnnjnn
+# Robert (@jjjjjjjjnnjnn)
 
-> 把重复劳动关进流水线，把有趣的灵魂放回终端。  
-> *Building deterministic pipelines, autonomous agents, and game-ready assets out of chaos.*
-
----
-
-### 🤖 Multi-Agent & Dev Tools
-
-- **[relayos-mcp](https://github.com/jjjjjjjjnnjnn/relayos-mcp)** — AI 团队指挥部：让昂贵的模型运筹帷幄，让免费的终端 Agent 披荆斩棘。Multi-agent orchestrator MCP server for Claude Code & Cursor.
-- **[ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet)** — 终端极简置顶摸鱼伴侣。通过 Windows 命名管道毫秒级监听 OpenCode / Claude Code / Antigravity 会话状态。
-- **[dsh-triage](https://github.com/jjjjjjjjnnjnn/dsh-triage)** — 本地插件兼容分诊台。在“装得上”与“跑得对”之间建立确定性判定层，640+ 测试严密守门。
-
-### 🎨 Automated 3D Pipelines & Games
-
-- **[oh_my_3Dworld](https://github.com/jjjjjjjjnnjnn/oh_my_3Dworld)** — *Dirty AI high-poly → one-click Game-Ready.* 本地一键自动化重拓扑、UV 展开、贴图烘焙与碰撞体生成（Blender + Godot）。
-- **[oh_my_3Dcharacter](https://github.com/jjjjjjjjnnjnn/oh_my_3Dcharacter)** — 零人工 3D 角色全自动产线：输入图 → 粗模定体量 → Wrap 吸附 → 自造骨架与蒙皮权重（GPL 严防死守，商用安全交付）。
-- **[Aftermask](https://github.com/jjjjjjjjnnjnn/aftermask)** — 叙事向独立游戏项目（Godot 4）。*“Every life leaves a mask on the world.”*
-
-### 🛠️ Creative Tech & Minimalist Gears
-
-- **songs** — 《AI脑内工位实录（赛博防疯指南）》：工业化双屏卡点 MV 生成系统（BPM 148 / Cyberpunk Slacking Core），治愈大模型“油腻过度共情”。
-- **remotie** — 极轻量自托管 Web 远程桌面。FastAPI + WebSocket 端到端加密流传输，拒绝臃肿。
-- **[auto-site-dl](https://github.com/jjjjjjjjnnjnn/auto-site-dl)** — 通用媒体采集器。人机验证弹窗协同 + 深度拉流 + SSRF 安全防护。
+Independent developer building local-first developer tools, multi-agent runtimes, and system utilities.  
+独立开发者，专注本地优先工具、智能体运行时与系统自动化。
 
 ---
 
-<p align="center">
-  <sub><i>Crafted with curiosity & automation.</i></sub>
-</p>
+### Projects
+
+- **[ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet)** — 4.17 MiB Windows status overlay for tracking DeepSeek Harness, Claude Code, OpenCode, and Antigravity sessions over local named pipes. Zero runtime dependencies, no outbound network.  
+  *Windows 会话状态置顶浮窗与托盘工具（4.17 MiB 纯 Go 构建），通过本地命名管道汇总会话，零网络出站，无外部运行时依赖。*
+
+- **[dsh-triage](https://github.com/jjjjjjjjnnjnn/dsh-triage)** — Diagnostic and verification CLI for DeepSeek Harness plugins. Decouples admission and runtime checks to troubleshoot silent failures and generate upgrade compatibility cards.  
+  *DeepSeek Harness 插件诊断 CLI，解耦准入与运行期状态，排查静默失效根因并生成升级兼容性卡片与审计台账。*
+
+- **[dsh-remedy](https://github.com/jjjjjjjjnnjnn/dsh-remedy)** — Resident fault-repair layer for DeepSeek Harness that detects fused tool calls and splits glued JSON objects at boundary roots.  
+  *DeepSeek Harness 粘连工具调用修复层，检测并切分模型并发输出中粘连的 JSON 负载，保障 Agent 循环正常推进。*
+
+- **[relayos-mcp](https://github.com/jjjjjjjjnnjnn/relayos-mcp)** — Multi-agent orchestrator MCP server for Claude Code and Cursor.  
+  *面向 Claude Code 与 Cursor 的多 Agent 协同编排 MCP 服务。*
+
+- **[auto-site-dl](https://github.com/jjjjjjjjnnjnn/auto-site-dl)** — Resilient media extraction tool with interactive challenge handling, stream extraction, and SSRF guardrails.  
+  *高容错媒体采集工具，支持人机验证协同拦截、流提取与 SSRF 安全防护。*
+
+- **[aftermask](https://github.com/jjjjjjjjnnjnn/aftermask)** — Experimental runtime and narrative logic running on local small LLMs (Godot 4).  
+  *基于本地小模型运行时与 Godot 4 的交互叙事实验。*
+
+---
+
+### Stack & Focus
+
+- **Languages:** Go, TypeScript / Node.js, Python, GDScript
+- **Focus:** Agent runtimes, Model Context Protocol (MCP), local-first tooling, Windows systems programming
+- **Contact:** [rongjiajun2025@outlook.com](mailto:rongjiajun2025@outlook.com)
