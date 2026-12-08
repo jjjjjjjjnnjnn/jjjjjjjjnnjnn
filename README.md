@@ -1,4 +1,4 @@
-﻿# Robert (@jjjjjjjjnnjnn)
+# Robert (@jjjjjjjjnnjnn)
 
 Independent developer building local-first developer tools, verifiable AI agent runtimes, and cross-platform systems utilities.  
 独立开发者，专注本地优先工具、可验证智能体运行时与跨平台系统自动化。
@@ -12,13 +12,18 @@ Independent developer building local-first developer tools, verifiable AI agent 
 
 | Project | Role | Verified Highlights | Install / Link |
 |---|---|---|---|
-| **[dsh-remedy](https://github.com/jjjjjjjjnnjnn/dsh-remedy)** | Resident stream repair & session doctor for DeepSeek Harness (`0.5.1`) | 55 verified patches; 62 historical bugs as property tests; 11 proved invariants (6 real edge bugs caught); 20x–1,125x core hot-path speedups; zero `app.asar` patches | `dsh plugin add dsh-remedy` · [Playground](https://jjjjjjjjnnjnn.github.io/dsh-remedy/) |
-| **[ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet)** | 56 px always-on-top AI agent status strip (`1.0.24` / DSH `1.2.37` / OpenCode `1.0.24`) | 4.56 MiB static Go binary (`CGO_ENABLED=0`), Windows · Linux X11 · macOS CI; tracks DeepSeek Harness, Claude Code, OpenCode, Antigravity locally | [Releases](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet/releases) |
-| **[dsh-triage](https://github.com/jjjjjjjjnnjnn/dsh-triage)** | Pre-flight compatibility & plugin forensics CLI for DSH (`0.3.15`) | Generates upgrade-day admission cards (declared ranges vs target runtime) & pinpoints silent plugin failures offline | `npx dsh-triage` |
-| **[relayos-mcp](https://github.com/jjjjjjjjnnjnn/relayos-mcp)** | Multi-agent orchestrator MCP server | Task & coordination layer for Claude Code and Cursor workflows | [Repo](https://github.com/jjjjjjjjnnjnn/relayos-mcp) |
-| **[auto-site-dl](https://github.com/jjjjjjjjnnjnn/auto-site-dl)** | Resilient media extraction & archiving CLI | Interactive challenge handling, stream extraction, SSRF guardrails | [Repo](https://github.com/jjjjjjjjnnjnn/auto-site-dl) |
-| **[aftermask](https://github.com/jjjjjjjjnnjnn/aftermask)** | Local small-LLM narrative runtime | Godot 4 interactive runtime demo | [Repo](https://github.com/jjjjjjjjnnjnn/aftermask) |
+| **[ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet)** | 56 px always-on-top AI agent status strip (`1.0.24` / DSH `1.2.37` / OpenCode `1.0.24`) | `4.58 MiB` static Go binary (`CGO_ENABLED=0`), `516` tests, zero telemetry; tracks DeepSeek Harness, Claude Code, OpenCode, Antigravity locally (Windows unsigned / SmartScreen, macOS CI-only) | `dsh plugin add dsh-ai-terminal-pet` · [Releases](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet/releases) |
+| **[dsh-remedy](https://github.com/jjjjjjjjnnjnn/dsh-remedy)** | Resident stream repair & session doctor for DeepSeek Harness (`0.5.1`) | Splits provably fused tool-call arguments on `llm/stream` and re-throws ambiguous payloads unchanged; `55` patches (`as of 0.4.20` fact card), `523` tests / `7` mutation gates, zero `app.asar` patches, macOS CI-only | `dsh plugin add dsh-remedy` · [Playground](https://jjjjjjjjnnjnn.github.io/dsh-remedy/) |
+| **[dsh-triage](https://github.com/jjjjjjjjnnjnn/dsh-triage)** | Offline, read-only judgment layer & pre-flight compatibility CLI for DSH (`0.4.0` npm / `v0.3.15` GitHub) | Generates upgrade-day admission cards & pinpoints silent plugin failures (`1,016` tests `as of 0.3.13`; `--apply` backup + `--undo`; local HTTP route has no DSH auth check; macOS CI-only) | `dsh-triage upgrade --to next --card` · [Repo](https://github.com/jjjjjjjjnnjnn/dsh-triage) |
 
+<details>
+<summary>Archived / Unmaintained Experiments</summary>
+
+- **[relayos-mcp](https://github.com/jjjjjjjjnnjnn/relayos-mcp)** — Multi-agent orchestrator MCP server for Claude Code and Cursor workflows *(archived / unmaintained)*
+- **[auto-site-dl](https://github.com/jjjjjjjjnnjnn/auto-site-dl)** — Resilient media extraction & archiving CLI with SSRF guardrails *(archived / unmaintained)*
+- **[aftermask](https://github.com/jjjjjjjjnnjnn/aftermask)** — Local small-LLM narrative runtime demo in Godot 4 *(archived / unmaintained)*
+
+</details>
 ---
 
 ### Proof & Engineering Discipline
